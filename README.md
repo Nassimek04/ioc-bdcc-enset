@@ -35,4 +35,4 @@ Injection via les annotations `@Service`, `@Repository`, `@Autowired`.
 - Maven
 
 ## Auteur
-**Nassime Khatib** - ENSET
+**Nassime Khatib** - EMSI
